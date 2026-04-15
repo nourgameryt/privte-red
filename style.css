@@ -1,0 +1,96 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background:#0f0f1a;
+    color:white;
+}
+
+/* background */
+.bg{
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:linear-gradient(-45deg,#0f0f1a,#1a1a2e,#2b2b4f);
+    background-size:400% 400%;
+    animation:move 10s infinite;
+    z-index:-1;
+}
+
+@keyframes move{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* card */
+.card{
+    width:420px;
+    margin:40px auto;
+    padding:20px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(18px);
+    border-radius:18px;
+    text-align:center;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+/* icons */
+.icon i{
+    font-size:45px;
+    color:#5865F2;
+}
+
+/* inputs */
+input,textarea{
+    width:90%;
+    margin:6px;
+    padding:10px;
+    border:none;
+    border-radius:10px;
+    outline:none;
+}
+
+/* buttons */
+button,.btn{
+    padding:10px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    margin:5px;
+    color:white;
+}
+
+button{
+    background:#5865F2;
+}
+
+.accept{background:#2ecc71;}
+.reject{background:#e74c3c;}
+
+/* answer */
+.answer{
+    background:#222;
+    margin:5px;
+    padding:8px;
+    border-radius:10px;
+    text-align:left;
+}
+
+/* toast */
+.toast{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#2ecc71;
+    padding:10px 15px;
+    border-radius:10px;
+    display:none;
+}
+
+.toast.show{
+    display:block;
+}
